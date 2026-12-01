@@ -75,5 +75,16 @@
     "universe_size": 12302,
     "picked_at": "2026-11-24T00:37:38+00:00",
     "rng": "python secrets.randbelow"
+  },
+  {
+    "week": 8,
+    "date": "2026-11-30",
+    "ticker": "SONM",
+    "name": "DNA X, Inc. - Common Stock",
+    "exchange": "NASDAQ",
+    "type": "Stock",
+    "universe_size": 12302,
+    "picked_at": "2026-12-01T03:37:33+00:00",
+    "rng": "python secrets.randbelow"
   }
 ]
