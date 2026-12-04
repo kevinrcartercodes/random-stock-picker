@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:05:06+00:00",
+ "generated_at": "2026-12-04T10:44:25+00:00",
  "rules": {
   "start": "2026-10-12",
   "review_weeks": 26,
@@ -101,16 +101,16 @@
  "as_of": "2026-12-03",
  "summary": {
   "invested": 587.7,
-  "market_value": 593.57,
+  "market_value": 593.64,
   "cash": 0.0,
-  "total_value": 593.57,
-  "total_return_pct": 1.0,
+  "total_value": 593.64,
+  "total_return_pct": 1.01,
   "realized_pl": 0.0,
   "dividends": 0.03,
   "positions": 8,
   "benchmark": "SPY",
-  "benchmark_value": 577.43,
-  "benchmark_return_pct": -1.75
+  "benchmark_value": 577.36,
+  "benchmark_return_pct": -1.76
  },
  "holdings": [
   {
@@ -122,7 +122,7 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 56.11,
-   "price": 60.7887,
+   "price": 60.79,
    "price_date": "2026-12-03",
    "value": 60.79,
    "dividends": 0.0,
@@ -154,11 +154,11 @@
    "drip_shares": 0.000671,
    "shares": 1.000671,
    "cost": 42.82,
-   "price": 42.99,
+   "price": 43.013,
    "price_date": "2026-12-03",
-   "value": 43.02,
+   "value": 43.04,
    "dividends": 0.03,
-   "return_pct": 0.46,
+   "return_pct": 0.52,
    "first_bought": "2026-11-16"
   },
   {
@@ -170,11 +170,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 96.63,
-   "price": 95.44,
+   "price": 95.501,
    "price_date": "2026-12-03",
-   "value": 95.44,
+   "value": 95.5,
    "dividends": 0.0,
-   "return_pct": -1.23,
+   "return_pct": -1.17,
    "first_bought": "2026-10-19"
   },
   {
@@ -186,11 +186,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 38.53,
-   "price": 36.655,
+   "price": 36.64,
    "price_date": "2026-12-03",
-   "value": 36.65,
+   "value": 36.64,
    "dividends": 0.0,
-   "return_pct": -4.87,
+   "return_pct": -4.91,
    "first_bought": "2026-11-09"
   },
   {
@@ -234,11 +234,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 12.35,
-   "price": 10.0699,
+   "price": 10.069,
    "price_date": "2026-12-03",
    "value": 10.07,
    "dividends": 0.0,
-   "return_pct": -18.46,
+   "return_pct": -18.47,
    "first_bought": "2026-10-12"
   }
  ],
@@ -550,9 +550,9 @@
   },
   {
    "date": "2026-12-03",
-   "value": 593.57,
+   "value": 593.64,
    "invested": 587.7,
-   "benchmark": 577.43
+   "benchmark": 577.36
   }
  ],
  "status": "active"
