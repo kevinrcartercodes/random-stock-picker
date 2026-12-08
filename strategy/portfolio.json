@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:49:11+00:00",
+ "generated_at": "2026-12-08T07:12:56+00:00",
  "rules": {
   "start": "2026-10-12",
   "review_weeks": 26,
@@ -197,7 +197,7 @@
    "drip_shares": 0.000671,
    "shares": 1.000671,
    "cost": 42.82,
-   "price": 41.7065,
+   "price": 41.707,
    "price_date": "2026-12-07",
    "value": 41.73,
    "dividends": 0.03,
