@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T02:58:39+00:00",
+ "generated_at": "2026-12-08T02:49:11+00:00",
  "rules": {
   "start": "2026-10-12",
   "review_weeks": 26,
   "keep": 12,
   "benchmark": "SPY"
  },
- "next_pick": "2026-12-07",
+ "next_pick": "2026-12-14",
  "next_review": "2027-04-12",
  "picks": [
   {
@@ -96,21 +96,32 @@
    "universe_size": 12302,
    "picked_at": "2026-12-01T03:37:33+00:00",
    "rng": "python secrets.randbelow"
+  },
+  {
+   "week": 9,
+   "date": "2026-12-07",
+   "ticker": "OBIO",
+   "name": "Orchestra BioMed Holdings, Inc. - Ordinary Shares",
+   "exchange": "NASDAQ",
+   "type": "Stock",
+   "universe_size": 12302,
+   "picked_at": "2026-12-08T02:49:11+00:00",
+   "rng": "python secrets.randbelow"
   }
  ],
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "summary": {
-  "invested": 587.7,
-  "market_value": 586.41,
+  "invested": 596.48,
+  "market_value": 593.7,
   "cash": 0.0,
-  "total_value": 586.41,
-  "total_return_pct": -0.22,
+  "total_value": 593.7,
+  "total_return_pct": -0.47,
   "realized_pl": 0.0,
-  "dividends": 0.03,
-  "positions": 8,
+  "dividends": 0.25,
+  "positions": 9,
   "benchmark": "SPY",
-  "benchmark_value": 568.69,
-  "benchmark_return_pct": -3.23
+  "benchmark_value": 572.05,
+  "benchmark_return_pct": -4.1
  },
  "holdings": [
   {
@@ -122,11 +133,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 56.11,
-   "price": 61.27,
-   "price_date": "2026-12-04",
-   "value": 61.27,
+   "price": 60.02,
+   "price_date": "2026-12-07",
+   "value": 60.02,
    "dividends": 0.0,
-   "return_pct": 9.2,
+   "return_pct": 6.97,
    "first_bought": "2026-11-23"
   },
   {
@@ -135,31 +146,31 @@
    "exchange": "NASDAQ",
    "type": "Stock",
    "bought_shares": 1.0,
-   "drip_shares": 0.0,
-   "shares": 1.0,
+   "drip_shares": 0.000775,
+   "shares": 1.000775,
    "cost": 278.04,
-   "price": 281.75,
-   "price_date": "2026-12-04",
-   "value": 281.75,
-   "dividends": 0.0,
-   "return_pct": 1.33,
+   "price": 283.98,
+   "price_date": "2026-12-07",
+   "value": 284.2,
+   "dividends": 0.22,
+   "return_pct": 2.22,
    "first_bought": "2026-11-02"
   },
   {
-   "ticker": "BAMG",
-   "name": "Brookstone Growth Stock ETF",
-   "exchange": "BATS",
-   "type": "ETF",
+   "ticker": "OBIO",
+   "name": "Orchestra BioMed Holdings, Inc. - Ordinary Shares",
+   "exchange": "NASDAQ",
+   "type": "Stock",
    "bought_shares": 1.0,
-   "drip_shares": 0.000671,
-   "shares": 1.000671,
-   "cost": 42.82,
-   "price": 42.21,
-   "price_date": "2026-12-04",
-   "value": 42.24,
-   "dividends": 0.03,
-   "return_pct": -1.36,
-   "first_bought": "2026-11-16"
+   "drip_shares": 0.0,
+   "shares": 1.0,
+   "cost": 8.78,
+   "price": 8.78,
+   "price_date": "2026-12-07",
+   "value": 8.78,
+   "dividends": 0.0,
+   "return_pct": 0.0,
+   "first_bought": "2026-12-07"
   },
   {
    "ticker": "ATTR",
@@ -170,12 +181,28 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 96.63,
-   "price": 95.08,
-   "price_date": "2026-12-04",
-   "value": 95.08,
+   "price": 94.67,
+   "price_date": "2026-12-07",
+   "value": 94.67,
    "dividends": 0.0,
-   "return_pct": -1.6,
+   "return_pct": -2.03,
    "first_bought": "2026-10-19"
+  },
+  {
+   "ticker": "BAMG",
+   "name": "Brookstone Growth Stock ETF",
+   "exchange": "BATS",
+   "type": "ETF",
+   "bought_shares": 1.0,
+   "drip_shares": 0.000671,
+   "shares": 1.000671,
+   "cost": 42.82,
+   "price": 41.7065,
+   "price_date": "2026-12-07",
+   "value": 41.73,
+   "dividends": 0.03,
+   "return_pct": -2.54,
+   "first_bought": "2026-11-16"
   },
   {
    "ticker": "ALLY",
@@ -186,11 +213,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 38.53,
-   "price": 36.87,
-   "price_date": "2026-12-04",
-   "value": 36.87,
+   "price": 36.7,
+   "price_date": "2026-12-07",
+   "value": 36.7,
    "dividends": 0.0,
-   "return_pct": -4.31,
+   "return_pct": -4.75,
    "first_bought": "2026-11-09"
   },
   {
@@ -202,11 +229,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 61.17,
-   "price": 57.61,
-   "price_date": "2026-12-04",
-   "value": 57.61,
+   "price": 56.13,
+   "price_date": "2026-12-07",
+   "value": 56.13,
    "dividends": 0.0,
-   "return_pct": -5.82,
+   "return_pct": -8.24,
    "first_bought": "2026-10-26"
   },
   {
@@ -218,11 +245,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 2.05,
-   "price": 1.82,
-   "price_date": "2026-12-04",
-   "value": 1.82,
+   "price": 1.65,
+   "price_date": "2026-12-07",
+   "value": 1.65,
    "dividends": 0.0,
-   "return_pct": -11.22,
+   "return_pct": -19.51,
    "first_bought": "2026-11-30"
   },
   {
@@ -234,16 +261,33 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 12.35,
-   "price": 9.774,
-   "price_date": "2026-12-04",
-   "value": 9.77,
+   "price": 9.817,
+   "price_date": "2026-12-07",
+   "value": 9.82,
    "dividends": 0.0,
-   "return_pct": -20.86,
+   "return_pct": -20.51,
    "first_bought": "2026-10-12"
   }
  ],
  "pending": [],
  "transactions": [
+  {
+   "date": "2026-12-07",
+   "type": "BUY",
+   "ticker": "OBIO",
+   "shares": 1.0,
+   "price": 8.78,
+   "amount": 8.78,
+   "week": 9
+  },
+  {
+   "date": "2026-12-07",
+   "type": "DIV",
+   "ticker": "GOOG",
+   "shares": 0.000775,
+   "price": 283.98,
+   "amount": 0.22
+  },
   {
    "date": "2026-11-30",
    "type": "BUY",
@@ -559,6 +603,12 @@
    "value": 586.41,
    "invested": 587.7,
    "benchmark": 568.69
+  },
+  {
+   "date": "2026-12-07",
+   "value": 593.7,
+   "invested": 596.48,
+   "benchmark": 572.05
   }
  ],
  "status": "active"
