@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:12:56+00:00",
+ "generated_at": "2026-12-09T05:58:55+00:00",
  "rules": {
   "start": "2026-10-12",
   "review_weeks": 26,
@@ -109,19 +109,19 @@
    "rng": "python secrets.randbelow"
   }
  ],
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "summary": {
   "invested": 596.48,
-  "market_value": 593.7,
+  "market_value": 589.38,
   "cash": 0.0,
-  "total_value": 593.7,
-  "total_return_pct": -0.47,
+  "total_value": 589.38,
+  "total_return_pct": -1.19,
   "realized_pl": 0.0,
   "dividends": 0.25,
   "positions": 9,
   "benchmark": "SPY",
-  "benchmark_value": 572.05,
-  "benchmark_return_pct": -4.1
+  "benchmark_value": 574.61,
+  "benchmark_return_pct": -3.67
  },
  "holdings": [
   {
@@ -133,11 +133,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 56.11,
-   "price": 60.02,
-   "price_date": "2026-12-07",
-   "value": 60.02,
+   "price": 59.69,
+   "price_date": "2026-12-08",
+   "value": 59.69,
    "dividends": 0.0,
-   "return_pct": 6.97,
+   "return_pct": 6.38,
    "first_bought": "2026-11-23"
   },
   {
@@ -149,44 +149,12 @@
    "drip_shares": 0.000775,
    "shares": 1.000775,
    "cost": 278.04,
-   "price": 283.98,
-   "price_date": "2026-12-07",
-   "value": 284.2,
+   "price": 280.06,
+   "price_date": "2026-12-08",
+   "value": 280.28,
    "dividends": 0.22,
-   "return_pct": 2.22,
+   "return_pct": 0.8,
    "first_bought": "2026-11-02"
-  },
-  {
-   "ticker": "OBIO",
-   "name": "Orchestra BioMed Holdings, Inc. - Ordinary Shares",
-   "exchange": "NASDAQ",
-   "type": "Stock",
-   "bought_shares": 1.0,
-   "drip_shares": 0.0,
-   "shares": 1.0,
-   "cost": 8.78,
-   "price": 8.78,
-   "price_date": "2026-12-07",
-   "value": 8.78,
-   "dividends": 0.0,
-   "return_pct": 0.0,
-   "first_bought": "2026-12-07"
-  },
-  {
-   "ticker": "ATTR",
-   "name": "Arin Tactical Tail Risk ETF",
-   "exchange": "BATS",
-   "type": "ETF",
-   "bought_shares": 1.0,
-   "drip_shares": 0.0,
-   "shares": 1.0,
-   "cost": 96.63,
-   "price": 94.67,
-   "price_date": "2026-12-07",
-   "value": 94.67,
-   "dividends": 0.0,
-   "return_pct": -2.03,
-   "first_bought": "2026-10-19"
   },
   {
    "ticker": "BAMG",
@@ -197,12 +165,44 @@
    "drip_shares": 0.000671,
    "shares": 1.000671,
    "cost": 42.82,
-   "price": 41.707,
-   "price_date": "2026-12-07",
-   "value": 41.73,
+   "price": 42.057,
+   "price_date": "2026-12-08",
+   "value": 42.09,
    "dividends": 0.03,
-   "return_pct": -2.54,
+   "return_pct": -1.72,
    "first_bought": "2026-11-16"
+  },
+  {
+   "ticker": "ATTR",
+   "name": "Arin Tactical Tail Risk ETF",
+   "exchange": "BATS",
+   "type": "ETF",
+   "bought_shares": 1.0,
+   "drip_shares": 0.0,
+   "shares": 1.0,
+   "cost": 96.63,
+   "price": 94.711,
+   "price_date": "2026-12-08",
+   "value": 94.71,
+   "dividends": 0.0,
+   "return_pct": -1.98,
+   "first_bought": "2026-10-19"
+  },
+  {
+   "ticker": "OBIO",
+   "name": "Orchestra BioMed Holdings, Inc. - Ordinary Shares",
+   "exchange": "NASDAQ",
+   "type": "Stock",
+   "bought_shares": 1.0,
+   "drip_shares": 0.0,
+   "shares": 1.0,
+   "cost": 8.78,
+   "price": 8.41,
+   "price_date": "2026-12-08",
+   "value": 8.41,
+   "dividends": 0.0,
+   "return_pct": -4.21,
+   "first_bought": "2026-12-07"
   },
   {
    "ticker": "ALLY",
@@ -213,11 +213,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 38.53,
-   "price": 36.7,
-   "price_date": "2026-12-07",
-   "value": 36.7,
+   "price": 36.82,
+   "price_date": "2026-12-08",
+   "value": 36.82,
    "dividends": 0.0,
-   "return_pct": -4.75,
+   "return_pct": -4.44,
    "first_bought": "2026-11-09"
   },
   {
@@ -229,11 +229,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 61.17,
-   "price": 56.13,
-   "price_date": "2026-12-07",
-   "value": 56.13,
+   "price": 55.91,
+   "price_date": "2026-12-08",
+   "value": 55.91,
    "dividends": 0.0,
-   "return_pct": -8.24,
+   "return_pct": -8.6,
    "first_bought": "2026-10-26"
   },
   {
@@ -245,11 +245,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 2.05,
-   "price": 1.65,
-   "price_date": "2026-12-07",
-   "value": 1.65,
+   "price": 1.68,
+   "price_date": "2026-12-08",
+   "value": 1.68,
    "dividends": 0.0,
-   "return_pct": -19.51,
+   "return_pct": -18.05,
    "first_bought": "2026-11-30"
   },
   {
@@ -261,11 +261,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 12.35,
-   "price": 9.817,
-   "price_date": "2026-12-07",
-   "value": 9.82,
+   "price": 9.79,
+   "price_date": "2026-12-08",
+   "value": 9.79,
    "dividends": 0.0,
-   "return_pct": -20.51,
+   "return_pct": -20.73,
    "first_bought": "2026-10-12"
   }
  ],
@@ -609,6 +609,12 @@
    "value": 593.7,
    "invested": 596.48,
    "benchmark": 572.05
+  },
+  {
+   "date": "2026-12-08",
+   "value": 589.37,
+   "invested": 596.48,
+   "benchmark": 574.61
   }
  ],
  "status": "active"
