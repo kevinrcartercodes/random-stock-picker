@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:33:52+00:00",
+ "generated_at": "2026-12-16T09:33:56+00:00",
  "rules": {
   "start": "2026-10-12",
   "review_weeks": 26,
@@ -120,19 +120,19 @@
    "rng": "python secrets.randbelow"
   }
  ],
- "as_of": "2026-12-15",
+ "as_of": "2026-12-14",
  "summary": {
   "invested": 695.24,
-  "market_value": 663.53,
+  "market_value": 664.65,
   "cash": 0.0,
-  "total_value": 663.53,
-  "total_return_pct": -4.56,
+  "total_value": 664.65,
+  "total_return_pct": -4.4,
   "realized_pl": 0.0,
   "dividends": 0.25,
   "positions": 10,
   "benchmark": "SPY",
-  "benchmark_value": 650.05,
-  "benchmark_return_pct": -6.5
+  "benchmark_value": 652.01,
+  "benchmark_return_pct": -6.22
  },
  "holdings": [
   {
@@ -144,28 +144,12 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 56.11,
-   "price": 59.61,
-   "price_date": "2026-12-15",
-   "value": 59.61,
+   "price": 59.33,
+   "price_date": "2026-12-14",
+   "value": 59.33,
    "dividends": 0.0,
-   "return_pct": 6.24,
+   "return_pct": 5.74,
    "first_bought": "2026-11-23"
-  },
-  {
-   "ticker": "MUNF",
-   "name": "Northern Trust 2036 Tax-Exempt Distributing Ladder ETF",
-   "exchange": "NYSE ARCA",
-   "type": "ETF",
-   "bought_shares": 1.0,
-   "drip_shares": 0.0,
-   "shares": 1.0,
-   "cost": 98.76,
-   "price": 98.755,
-   "price_date": "2026-12-15",
-   "value": 98.75,
-   "dividends": 0.0,
-   "return_pct": -0.01,
-   "first_bought": "2026-12-14"
   },
   {
    "ticker": "OBIO",
@@ -176,12 +160,28 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 8.78,
-   "price": 8.76,
-   "price_date": "2026-12-15",
-   "value": 8.76,
+   "price": 8.85,
+   "price_date": "2026-12-14",
+   "value": 8.85,
    "dividends": 0.0,
-   "return_pct": -0.23,
+   "return_pct": 0.8,
    "first_bought": "2026-12-07"
+  },
+  {
+   "ticker": "MUNF",
+   "name": "Northern Trust 2036 Tax-Exempt Distributing Ladder ETF",
+   "exchange": "NYSE ARCA",
+   "type": "ETF",
+   "bought_shares": 1.0,
+   "drip_shares": 0.0,
+   "shares": 1.0,
+   "cost": 98.76,
+   "price": 98.76,
+   "price_date": "2026-12-14",
+   "value": 98.76,
+   "dividends": 0.0,
+   "return_pct": 0.0,
+   "first_bought": "2026-12-14"
   },
   {
    "ticker": "ATTR",
@@ -192,8 +192,8 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 96.63,
-   "price": 93.7594,
-   "price_date": "2026-12-15",
+   "price": 93.759,
+   "price_date": "2026-12-14",
    "value": 93.76,
    "dividends": 0.0,
    "return_pct": -2.97,
@@ -209,7 +209,7 @@
    "shares": 1.000671,
    "cost": 42.82,
    "price": 40.67,
-   "price_date": "2026-12-15",
+   "price_date": "2026-12-14",
    "value": 40.7,
    "dividends": 0.03,
    "return_pct": -4.96,
@@ -224,11 +224,11 @@
    "drip_shares": 0.000775,
    "shares": 1.000775,
    "cost": 278.04,
-   "price": 262.93,
-   "price_date": "2026-12-15",
-   "value": 263.13,
+   "price": 263.04,
+   "price_date": "2026-12-14",
+   "value": 263.24,
    "dividends": 0.22,
-   "return_pct": -5.36,
+   "return_pct": -5.32,
    "first_bought": "2026-11-02"
   },
   {
@@ -240,11 +240,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 38.53,
-   "price": 35.205,
-   "price_date": "2026-12-15",
-   "value": 35.21,
+   "price": 36.09,
+   "price_date": "2026-12-14",
+   "value": 36.09,
    "dividends": 0.0,
-   "return_pct": -8.63,
+   "return_pct": -6.33,
    "first_bought": "2026-11-09"
   },
   {
@@ -256,11 +256,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 61.17,
-   "price": 52.455,
-   "price_date": "2026-12-15",
-   "value": 52.46,
+   "price": 52.93,
+   "price_date": "2026-12-14",
+   "value": 52.93,
    "dividends": 0.0,
-   "return_pct": -14.25,
+   "return_pct": -13.47,
    "first_bought": "2026-10-26"
   },
   {
@@ -272,11 +272,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 12.35,
-   "price": 9.635,
-   "price_date": "2026-12-15",
-   "value": 9.64,
+   "price": 9.48,
+   "price_date": "2026-12-14",
+   "value": 9.48,
    "dividends": 0.0,
-   "return_pct": -21.98,
+   "return_pct": -23.24,
    "first_bought": "2026-10-12"
   },
   {
@@ -675,12 +675,6 @@
    "value": 664.65,
    "invested": 695.24,
    "benchmark": 652.01
-  },
-  {
-   "date": "2026-12-15",
-   "value": 663.52,
-   "invested": 695.24,
-   "benchmark": 650.05
   }
  ],
  "status": "active"
