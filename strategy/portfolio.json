@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:29:33+00:00",
+ "generated_at": "2026-12-22T02:47:50+00:00",
  "rules": {
   "start": "2026-10-12",
   "review_weeks": 26,
@@ -134,10 +134,10 @@
  "as_of": "2026-12-21",
  "summary": {
   "invested": 719.62,
-  "market_value": 718.54,
+  "market_value": 718.58,
   "cash": 0.0,
-  "total_value": 718.54,
-  "total_return_pct": -0.15,
+  "total_value": 718.58,
+  "total_return_pct": -0.14,
   "realized_pl": 0.0,
   "dividends": 0.48,
   "positions": 11,
@@ -155,7 +155,7 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 56.11,
-   "price": 62.5296,
+   "price": 62.53,
    "price_date": "2026-12-21",
    "value": 62.53,
    "dividends": 0.0,
@@ -187,11 +187,11 @@
    "drip_shares": 0.000671,
    "shares": 1.000671,
    "cost": 42.82,
-   "price": 43.13,
+   "price": 43.1855,
    "price_date": "2026-12-21",
-   "value": 43.16,
+   "value": 43.21,
    "dividends": 0.03,
-   "return_pct": 0.79,
+   "return_pct": 0.92,
    "first_bought": "2026-11-16"
   },
   {
@@ -235,9 +235,9 @@
    "drip_shares": 0.002398,
    "shares": 1.002398,
    "cost": 98.76,
-   "price": 98.4,
+   "price": 98.392,
    "price_date": "2026-12-21",
-   "value": 98.64,
+   "value": 98.63,
    "dividends": 0.24,
    "return_pct": -0.13,
    "first_bought": "2026-12-14"
@@ -251,7 +251,7 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 96.63,
-   "price": 95.37,
+   "price": 95.3723,
    "price_date": "2026-12-21",
    "value": 95.37,
    "dividends": 0.0,
@@ -299,11 +299,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 12.35,
-   "price": 9.61,
+   "price": 9.608,
    "price_date": "2026-12-21",
    "value": 9.61,
    "dividends": 0.0,
-   "return_pct": -22.19,
+   "return_pct": -22.2,
    "first_bought": "2026-10-12"
   },
   {
@@ -746,7 +746,7 @@
   },
   {
    "date": "2026-12-21",
-   "value": 718.53,
+   "value": 718.58,
    "invested": 719.62,
    "benchmark": 710.41
   }
