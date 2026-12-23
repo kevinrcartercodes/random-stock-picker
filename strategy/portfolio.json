@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:47:50+00:00",
+ "generated_at": "2026-12-23T01:33:15+00:00",
  "rules": {
   "start": "2026-10-12",
   "review_weeks": 26,
@@ -187,7 +187,7 @@
    "drip_shares": 0.000671,
    "shares": 1.000671,
    "cost": 42.82,
-   "price": 43.1855,
+   "price": 43.186,
    "price_date": "2026-12-21",
    "value": 43.21,
    "dividends": 0.03,
@@ -235,11 +235,11 @@
    "drip_shares": 0.002398,
    "shares": 1.002398,
    "cost": 98.76,
-   "price": 98.392,
+   "price": 98.39,
    "price_date": "2026-12-21",
    "value": 98.63,
    "dividends": 0.24,
-   "return_pct": -0.13,
+   "return_pct": -0.14,
    "first_bought": "2026-12-14"
   },
   {
@@ -251,7 +251,7 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 96.63,
-   "price": 95.3723,
+   "price": 95.372,
    "price_date": "2026-12-21",
    "value": 95.37,
    "dividends": 0.0,
