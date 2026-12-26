@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:31:46+00:00",
+ "generated_at": "2026-12-26T01:28:06+00:00",
  "rules": {
   "start": "2026-10-12",
   "review_weeks": 26,
@@ -131,19 +131,19 @@
    "rng": "python secrets.randbelow"
   }
  ],
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "summary": {
   "invested": 719.62,
-  "market_value": 717.85,
+  "market_value": 720.26,
   "cash": 0.0,
-  "total_value": 717.85,
-  "total_return_pct": -0.25,
+  "total_value": 720.26,
+  "total_return_pct": 0.09,
   "realized_pl": 0.0,
   "dividends": 0.48,
   "positions": 11,
   "benchmark": "SPY",
-  "benchmark_value": 713.29,
-  "benchmark_return_pct": -0.88
+  "benchmark_value": 718.91,
+  "benchmark_return_pct": -0.1
  },
  "holdings": [
   {
@@ -155,11 +155,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 56.11,
-   "price": 61.93,
-   "price_date": "2026-12-23",
-   "value": 61.93,
+   "price": 62.0,
+   "price_date": "2026-12-24",
+   "value": 62.0,
    "dividends": 0.0,
-   "return_pct": 10.37,
+   "return_pct": 10.5,
    "first_bought": "2026-11-23"
   },
   {
@@ -171,11 +171,11 @@
    "drip_shares": 0.000775,
    "shares": 1.000775,
    "cost": 278.04,
-   "price": 285.5,
-   "price_date": "2026-12-23",
-   "value": 285.72,
+   "price": 289.2,
+   "price_date": "2026-12-24",
+   "value": 289.42,
    "dividends": 0.22,
-   "return_pct": 2.76,
+   "return_pct": 4.09,
    "first_bought": "2026-11-02"
   },
   {
@@ -187,11 +187,11 @@
    "drip_shares": 0.000671,
    "shares": 1.000671,
    "cost": 42.82,
-   "price": 43.24,
-   "price_date": "2026-12-23",
-   "value": 43.27,
+   "price": 43.53,
+   "price_date": "2026-12-24",
+   "value": 43.56,
    "dividends": 0.03,
-   "return_pct": 1.05,
+   "return_pct": 1.72,
    "first_bought": "2026-11-16"
   },
   {
@@ -203,11 +203,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 24.38,
-   "price": 24.39,
-   "price_date": "2026-12-23",
-   "value": 24.39,
+   "price": 24.51,
+   "price_date": "2026-12-24",
+   "value": 24.51,
    "dividends": 0.0,
-   "return_pct": 0.04,
+   "return_pct": 0.53,
    "first_bought": "2026-12-21"
   },
   {
@@ -219,28 +219,12 @@
    "drip_shares": 0.002398,
    "shares": 1.002398,
    "cost": 98.76,
-   "price": 98.14,
-   "price_date": "2026-12-23",
-   "value": 98.38,
+   "price": 98.29,
+   "price_date": "2026-12-24",
+   "value": 98.53,
    "dividends": 0.24,
-   "return_pct": -0.39,
+   "return_pct": -0.24,
    "first_bought": "2026-12-14"
-  },
-  {
-   "ticker": "ATTR",
-   "name": "Arin Tactical Tail Risk ETF",
-   "exchange": "BATS",
-   "type": "ETF",
-   "bought_shares": 1.0,
-   "drip_shares": 0.0,
-   "shares": 1.0,
-   "cost": 96.63,
-   "price": 95.439,
-   "price_date": "2026-12-23",
-   "value": 95.44,
-   "dividends": 0.0,
-   "return_pct": -1.23,
-   "first_bought": "2026-10-19"
   },
   {
    "ticker": "ALLY",
@@ -251,11 +235,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 38.53,
-   "price": 37.81,
-   "price_date": "2026-12-23",
-   "value": 37.81,
+   "price": 38.25,
+   "price_date": "2026-12-24",
+   "value": 38.25,
    "dividends": 0.0,
-   "return_pct": -1.87,
+   "return_pct": -0.73,
    "first_bought": "2026-11-09"
   },
   {
@@ -267,12 +251,28 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 8.78,
-   "price": 8.48,
-   "price_date": "2026-12-23",
-   "value": 8.48,
+   "price": 8.52,
+   "price_date": "2026-12-24",
+   "value": 8.52,
    "dividends": 0.0,
-   "return_pct": -3.42,
+   "return_pct": -2.96,
    "first_bought": "2026-12-07"
+  },
+  {
+   "ticker": "ATTR",
+   "name": "Arin Tactical Tail Risk ETF",
+   "exchange": "BATS",
+   "type": "ETF",
+   "bought_shares": 1.0,
+   "drip_shares": 0.0,
+   "shares": 1.0,
+   "cost": 96.63,
+   "price": 92.83,
+   "price_date": "2026-12-24",
+   "value": 92.83,
+   "dividends": 0.0,
+   "return_pct": -3.93,
+   "first_bought": "2026-10-19"
   },
   {
    "ticker": "LKFN",
@@ -283,11 +283,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 61.17,
-   "price": 51.56,
-   "price_date": "2026-12-23",
-   "value": 51.56,
+   "price": 52.1,
+   "price_date": "2026-12-24",
+   "value": 52.1,
    "dividends": 0.0,
-   "return_pct": -15.71,
+   "return_pct": -14.83,
    "first_bought": "2026-10-26"
   },
   {
@@ -299,11 +299,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 12.35,
-   "price": 9.363,
-   "price_date": "2026-12-23",
-   "value": 9.36,
+   "price": 9.156,
+   "price_date": "2026-12-24",
+   "value": 9.16,
    "dividends": 0.0,
-   "return_pct": -24.19,
+   "return_pct": -25.86,
    "first_bought": "2026-10-12"
   },
   {
@@ -315,11 +315,11 @@
    "drip_shares": 0.0,
    "shares": 1.0,
    "cost": 2.05,
-   "price": 1.51,
-   "price_date": "2026-12-23",
-   "value": 1.51,
+   "price": 1.38,
+   "price_date": "2026-12-24",
+   "value": 1.38,
    "dividends": 0.0,
-   "return_pct": -26.34,
+   "return_pct": -32.68,
    "first_bought": "2026-11-30"
   }
  ],
@@ -761,6 +761,12 @@
    "value": 717.85,
    "invested": 719.62,
    "benchmark": 713.29
+  },
+  {
+   "date": "2026-12-24",
+   "value": 720.25,
+   "invested": 719.62,
+   "benchmark": 718.91
   }
  ],
  "status": "active"
